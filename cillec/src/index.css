@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  --color-primery-50: rgb(57, 69, 8);
+  --color-primery-100:rgb(211,254,157);
+  --color-primery-200: rgb(97,145,17);
+  --color-primery-300: rgb(69, 14, 14);
+  --color-primery-400: rgb(137, 108, 108);
+  --color-primery-500: rgb(245, 245, 245);
+  }
